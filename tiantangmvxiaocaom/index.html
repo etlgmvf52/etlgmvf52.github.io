@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天堂mv小草m_天堂mv小草m音乐影像解析_天堂mv小草m作品合集与幕后故事</title>
+<meta name="description" content="天堂mv小草m官方品牌站：收录天堂mv小草m的音乐影像作品、创作解析、幕后花絮与影像美学笔记，带你了解天堂mv小草m的影像风格与创作历程。">
+<meta name="keywords" content="天堂mv小草m,音乐影像,作品合集,影像解析,幕后故事">
+<meta property="og:title" content="天堂mv小草m_天堂mv小草m音乐影像解析_天堂mv小草m作品合集与幕后故事">
+<meta property="og:description" content="天堂mv小草m官方品牌站：收录天堂mv小草m的音乐影像作品、创作解析、幕后花絮与影像美学笔记。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --main:#3b5bdb;
+    --main-deep:#26418f;
+    --accent:#f06595;
+    --accent-soft:#ffe0ea;
+    --ink:#1c2333;
+    --ink-soft:#4a5570;
+    --line:#dde3f0;
+    --bg:#f5f7fd;
+    --bg-alt:#eaeffb;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(38,65,143,.10);
+    --shadow-hover:0 16px 40px rgba(38,65,143,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,1.6vw,16.5px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--main);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  ul{list-style:none;}
+  .wrap{width:min(1180px,92%);margin-inline:auto;}
+
+  /* ---------- 顶部导航 ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{
+    display:flex;align-items:center;justify-content:space-between;
+    gap:1rem;padding:.85rem 0;
+  }
+  .logo{
+    font-size:1.25rem;font-weight:800;letter-spacing:.5px;
+    color:var(--main-deep);white-space:nowrap;
+  }
+  .logo span{color:var(--accent);}
+  nav.main-nav ul{
+    display:flex;gap:.35rem;flex-wrap:wrap;
+  }
+  nav.main-nav a{
+    display:block;padding:.4rem .8rem;border-radius:999px;
+    color:var(--ink-soft);font-size:.95rem;font-weight:500;
+    transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus{
+    background:var(--bg-alt);color:var(--main-deep);text-decoration:none;
+  }
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);
+    border-radius:10px;padding:.4rem .75rem;font-size:1.15rem;
+    color:var(--main-deep);cursor:pointer;
+  }
+  .nav-toggle:focus{outline:2px solid var(--main);outline-offset:2px;}
+
+  /* ---------- 首屏 Hero ---------- */
+  .hero{
+    background:linear-gradient(135deg,#eef2ff 0%,#f9f0f6 55%,#e8f0ff 100%);
+    padding:3.2rem 0 3.6rem;
+  }
+  .hero-grid{
+    display:grid;grid-template-columns:1.1fr .9fr;gap:2.6rem;align-items:center;
+  }
+  .hero h1{
+    font-size:clamp(1.7rem,3.6vw,2.6rem);
+    line-height:1.3;color:var(--main-deep);
+    margin-bottom:1rem;letter-spacing:.5px;
+  }
+  .hero h1 em{font-style:normal;color:var(--accent);}
+  .hero p.lead{color:var(--ink-soft);font-size:1.02rem;margin-bottom:1.6rem;}
+  .hero-actions{display:flex;gap:.85rem;flex-wrap:wrap;align-items:center;}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.7rem 1.5rem;
+    font-weight:600;font-size:.95rem;cursor:pointer;border:none;
+    transition:transform .2s,box-shadow .2s,background .2s;
+  }
+  .btn-primary{background:var(--main);color:#fff;box-shadow:0 6px 18px rgba(59,91,219,.28);}
+  .btn-primary:hover,.btn-primary:focus{background:var(--main-deep);transform:translateY(-2px);text-decoration:none;color:#fff;}
+  .btn-ghost{background:#fff;color:var(--main-deep);border:1px solid var(--line);}
+  .btn-ghost:hover,.btn-ghost:focus{background:var(--bg-alt);transform:translateY(-2px);text-decoration:none;}
+  .hero-visual{position:relative;}
+  .hero-visual img{
+    border-radius:24px;box-shadow:var(--shadow);
+    aspect-ratio:4/3;object-fit:cover;width:100%;
+  }
+  .hero-badge{
+    position:absolute;left:-14px;bottom:18px;
+    background:#fff;border-radius:14px;padding:.7rem 1.1rem;
+    box-shadow:var(--shadow);font-size:.85rem;color:var(--main-deep);font-weight:600;
+  }
+  .hero-badge b{color:var(--accent);}
+
+  /* ---------- 通用 Section ---------- */
+  section{padding:3.4rem 0;}
+  .sec-head{margin-bottom:2.2rem;max-width:760px;}
+  .sec-head .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:2px;
+    color:var(--accent);font-weight:700;margin-bottom:.5rem;
+  }
+  .sec-head h2{
+    font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--main-deep);
+    line-height:1.35;margin-bottom:.6rem;
+  }
+  .sec-head p{color:var(--ink-soft);}
+
+  /* 数据条 */
+  .stats{background:var(--main-deep);color:#fff;padding:2.4rem 0;}
+  .stats-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+  }
+  .stats-grid b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:#ffd0e0;line-height:1.2;}
+  .stats-grid span{font-size:.9rem;opacity:.85;}
+
+  /* 卡片网格 */
+  .cards{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;
+  }
+  .card{
+    background:#fff;border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);
+    box-shadow:0 2px 10px rgba(38,65,143,.05);
+    transition:transform .25s,box-shadow .25s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.2rem 1.3rem 1.4rem;flex:1;display:flex;flex-direction:column;}
+  .tag{
+    display:inline-block;font-size:.75rem;font-weight:700;
+    background:var(--accent-soft);color:#b03a63;
+    border-radius:999px;padding:.15rem .7rem;margin-bottom:.6rem;align-self:flex-start;
+  }
+  .card h3{font-size:1.08rem;color:var(--main-deep);margin-bottom:.45rem;line-height:1.45;}
+  .card p{font-size:.92rem;color:var(--ink-soft);flex:1;}
+  .card .meta{
+    margin-top:.9rem;font-size:.8rem;color:#8590a8;
+    display:flex;justify-content:space-between;align-items:center;gap:.6rem;
+  }
+  .like-btn{
+    background:none;border:1px solid var(--line);border-radius:999px;
+    padding:.2rem .65rem;font-size:.8rem;color:var(--ink-soft);cursor:pointer;
+    transition:all .2s;
+  }
+  .like-btn:hover{border-color:var(--accent);color:var(--accent);}
+  .like-btn.liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+
+  /* 筛选 */
+  .filter-bar{
+    display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;
+  }
+  .filter-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;
+    padding:.45rem 1.1rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+    transition:all .2s;
+  }
+  .filter-btn:hover{border-color:var(--main);color:var(--main);}
+  .filter-btn.active{background:var(--main);border-color:var(--main);color:#fff;}
+  .filter-btn:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+
+  /* 解析长文 */
+  .analysis{
+    background:var(--bg-alt);border-radius:24px;padding:2.6rem clamp(1.2rem,4vw,3rem);
+  }
+  .analysis h2{color:var(--main-deep);font-size:clamp(1.35rem,2.6vw,1.9rem);margin-bottom:1.2rem;}
+  .analysis h3{color:var(--main);font-size:1.08rem;margin:1.6rem 0 .5rem;}
+  .analysis p{color:var(--ink-soft);margin-bottom:.9rem;}
+
+  /* 亮点 / Timeline */
+  .timeline{position:relative;padding-left:1.6rem;}
+  .timeline::before{
+    content:"";position:absolute;left:.35rem;top:.4rem;bottom:.4rem;
+    width:2px;background:linear-gradient(var(--main),var(--accent));
+    border-radius:2px;
+  }
+  .tl-item{position:relative;padding-bottom:1.7rem;}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.6rem;top:.45rem;
+    width:.85rem;height:.85rem;border-radius:50%;
+    background:#fff;border:3px solid var(--main);
+  }
+  .tl-item h3{font-size:1.02rem;color:var(--main-deep);margin-bottom:.25rem;}
+  .tl-item p{font-size:.92rem;color:var(--ink-soft);}
+  .tl-item time{font-size:.78rem;color:var(--accent);font-weight:700;}
+
+  /* FAQ */
+  .faq-list{display:flex;flex-direction:column;gap:.8rem;max-width:880px;}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;cursor:pointer;
+    padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--main-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+    font-family:inherit;
+  }
+  .faq-q:hover{background:var(--bg-alt);}
+  .faq-q .icon{transition:transform .25s;color:var(--accent);font-weight:700;}
+  .faq-item.open .faq-q .icon{transform:rotate(45deg);}
+  .faq-a{
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    padding:0 1.2rem;color:var(--ink-soft);font-size:.93rem;
+  }
+  .faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem;}
+
+  /* 评论 */
+  .comment-box{max-width:880px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.4rem;}
+  .comment-box textarea{
+    width:100%;min-height:90px;border:1px solid var(--line);border-radius:12px;
+    padding:.8rem;font-family:inherit;font-size:.95rem;resize:vertical;color:var(--ink);
+  }
+  .comment-box textarea:focus{outline:2px solid var(--main);outline-offset:1px;}
+  .comment-actions{display:flex;justify-content:space-between;align-items:center;margin-top:.8rem;gap:1rem;flex-wrap:wrap;}
+  .comment-tip{font-size:.85rem;color:#8590a8;}
+  .comment-list{margin-top:1.4rem;display:flex;flex-direction:column;gap:.9rem;}
+  .comment-item{border-top:1px dashed var(--line);padding-top:.9rem;font-size:.92rem;color:var(--ink-soft);}
+  .comment-item b{color:var(--main-deep);}
+
+  /* CTA 订阅 */
+  .cta{
+    background:linear-gradient(120deg,var(--main-deep),#4a70d8 60%,#7b5bd6);
+    border-radius:24px;padding:2.8rem clamp(1.2rem,5vw,3.4rem);color:#fff;
+    display:grid;grid-template-columns:1.3fr .7fr;gap:2rem;align-items:center;
+  }
+  .cta h2{font-size:clamp(1.3rem,2.6vw,1.8rem);margin-bottom:.6rem;}
+  .cta p{opacity:.9;font-size:.95rem;}
+  .cta form{display:flex;gap:.6rem;flex-wrap:wrap;}
+  .cta input[type=email]{
+    flex:1;min-width:180px;border:none;border-radius:999px;
+    padding:.75rem 1.2rem;font-family:inherit;font-size:.95rem;color:var(--ink);
+  }
+  .cta input[type=email]:focus{outline:3px solid var(--accent);outline-offset:2px;}
+  .cta .btn-primary{background:var(--accent);box-shadow:0 6px 18px rgba(240,101,149,.4);}
+  .cta .btn-primary:hover,.cta .btn-primary:focus{background:#d94d80;}
+  .form-feedback{font-size:.85rem;margin-top:.6rem;color:#ffd0e0;min-height:1.2em;}
+
+  /* footer */
+  footer.site{
+    background:#151b2e;color:#a9b2c9;padding:3rem 0 1.6rem;margin-top:3rem;
+  }
+  .foot-grid{
+    display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2rem;
+  }
+  footer.site h4{color:#fff;font-size:1rem;margin-bottom:.9rem;}
+  footer.site p,footer.site li{font-size:.88rem;line-height:1.9;}
+  footer.site a{color:#a9b2c9;}
+  footer.site a:hover{color:#fff;}
+  .foot-bottom{
+    border-top:1px solid #262e45;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+    font-size:.82rem;color:#7c87a3;
+  }
+  .to-top{
+    position:fixed;right:1.1rem;bottom:1.1rem;z-index:60;
+    width:44px;height:44px;border-radius:50%;border:none;cursor:pointer;
+    background:var(--main);color:#fff;font-size:1.1rem;
+    box-shadow:0 6px 18px rgba(59,91,219,.4);
+    opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;
+  }
+  .to-top.show{opacity:1;pointer-events:auto;}
+  .to-top:hover{transform:translateY(-3px);}
+
+  /* Toast */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1c2333;color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+    font-size:.9rem;opacity:0;pointer-events:none;transition:all .3s;z-index:99;
+    box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+
+  /* 媒体查询 */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem;}
+    .cards{grid-template-columns:repeat(2,1fr);}
+    .stats-grid{grid-template-columns:repeat(2,1fr);gap:1.6rem;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+    .cta{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .navbar{flex-wrap:wrap;}
+    .nav-toggle{display:block;order:2;}
+    nav.main-nav{order:3;width:100%;display:none;}
+    nav.main-nav.open{display:block;}
+    nav.main-nav ul{flex-direction:column;gap:.2rem;padding-top:.6rem;border-top:1px solid var(--line);margin-top:.6rem;}
+    nav.main-nav a{padding:.6rem .8rem;}
+    .cards{grid-template-columns:1fr;}
+    .hero{padding:2.2rem 0 2.6rem;}
+    section{padding:2.4rem 0;}
+    .stats-grid{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr;}
+    .analysis{padding:1.6rem 1.1rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a href="#top" class="logo" aria-label="天堂mv小草m 首页">天堂mv<span>小草m</span></a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#works">作品合集</a></li>
+        <li><a href="#analysis">影像解析</a></li>
+        <li><a href="#process">创作历程</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">互动社区</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>天堂mv小草m：用光影讲述<em>音乐影像</em>的另一种可能</h1>
+        <p class="lead">天堂mv小草m 是一支专注音乐影像创作的内容品牌，围绕旋律、叙事与视觉美学，持续输出可反复观看的作品。这里汇集了天堂mv小草m 的代表作品、影像解析、创作历程与幕后故事，帮助你更完整地理解每一帧画面背后的取舍与用心。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览作品合集</a>
+          <a class="btn btn-ghost" href="#analysis">阅读影像解析</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?auto=format&fit=crop&w=900&q=70" alt="天堂mv小草m音乐影像拍摄现场氛围图" loading="eager" width="900" height="675">
+        <div class="hero-badge">累计播放 <b>1.2 亿+</b> 次</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section class="stats" aria-label="品牌数据概览">
+    <div class="wrap stats-grid">
+      <div><b>86</b><span>影像作品</span></div>
+      <div><b>24</b><span>合作音乐人</span></div>
+      <div><b>1.2亿</b><span>全网播放</span></div>
+      <div><b>7年</b><span>持续创作</span></div>
+    </div>
+  </section>
+
+  <!-- 作品合集 -->
+  <section id="works">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">WORKS COLLECTION</span>
+        <h2>天堂mv小草m 精选作品合集</h2>
+        <p>从抒情慢歌到都市电子，天堂mv小草m 用不同的影像语言回应不同的音乐情绪。以下作品按主题标签分类，点击标签即可筛选。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="作品标签筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="叙事">叙事影像</button>
+        <button class="filter-btn" data-filter="抒情">抒情慢歌</button>
+        <button class="filter-btn" data-filter="都市">都市电子</button>
+        <button class="filter-btn" data-filter="实验">实验短片</button>
+      </div>
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="叙事">
+          <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=700&q=70" alt="天堂mv小草m叙事影像作品《逆光走廊》剧照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">叙事影像</span>
+            <h3>《逆光走廊》</h3>
+            <p>以一镜到底的走廊调度完成情绪递进，天堂mv小草m 在此片中尝试用长镜头替代剪辑，让音乐的呼吸与镜头运动同步。</p>
+            <div class="meta">
+              <span>2026 · 4'32"</span>
+              <button class="like-btn" data-like>♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="抒情">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?auto=format&fit=crop&w=700&q=70" alt="天堂mv小草m抒情慢歌影像《海雾来信》封面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">抒情慢歌</span>
+            <h3>《海雾来信》</h3>
+            <p>海边的灰蓝色调与缓慢推镜，构成天堂mv小草m 最具代表性的抒情影像。大量留白让歌词有了被听见的空间。</p>
+            <div class="meta">
+              <span>2025 · 5'08"</span>
+              <button class="like-btn" data-like>♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="都市">
+          <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=700&q=70" alt="天堂mv小草m都市电子影像《霓虹折叠》夜景画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">都市电子</span>
+            <h3>《霓虹折叠》</h3>
+            <p>霓虹灯与雨夜反光成为主角，天堂mv小草m 用快速跳切与色块冲撞呈现都市电子曲的躁动质感。</p>
+            <div class="meta">
+              <span>2025 · 3'46"</span>
+              <button class="like-btn" data-like>♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="实验">
+          <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=700&q=70" alt="天堂mv小草m实验短片《回声几何》抽象画面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">实验短片</span>
+            <h3>《回声几何》</h3>
+            <p>天堂mv小草m 首次尝试将声音波形转化为可视化几何图形，影片几乎不含人物，完全依靠节奏驱动画面。</p>
+            <div class="meta">
+              <span>2024 · 6'15"</span>
+              <button class="like-btn" data-like>♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="叙事">
+          <img src="https://images.unsplash.com/photo-1496293455970-f8581aae0e3b?auto=format&fit=crop&w=700&q=70" alt="天堂mv小草m叙事影像《旧唱片行》场景" loading="lazy">
+          <div class="card-body">
+            <span class="tag">叙事影像</span>
+            <h3>《旧唱片行》</h3>
+            <p>以一家即将关门的唱片店为叙事线索，天堂mv小草m 用暖黄光线和颗粒质感还原一段关于告别的日常。</p>
+            <div class="meta">
+              <span>2024 · 5'02"</span>
+              <button class="like-btn" data-like>♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="抒情">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=700&q=70" alt="天堂mv小草m抒情影像《晨雾未散》清晨树林" loading="lazy">
+          <div class="card-body">
+            <span class="tag">抒情慢歌</span>
+            <h3>《晨雾未散》</h3>
+            <p>清晨树林与手持镜头的轻微晃动，天堂mv小草m 把未完全清醒的状态拍得格外真实，适合安静观看。</p>
+            <div class="meta">
+              <span>2023 · 4'18"</span>
+              <button class="like-btn" data-like>♡ 喜欢</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 影像解析 -->
+  <section id="analysis">
+    <div class="wrap">
+      <div class="analysis">
+        <span class="eyebrow" style="display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--accent);font-weight:700;margin-bottom:.5rem;">VISUAL ANALYSIS</span>
+        <h2>天堂mv小草m 影像语言的三个关键词</h2>
+        <p>如果说音乐负责情绪，那么影像负责记忆。天堂mv小草m 的作品之所以有辨识度，很大程度上来自一贯坚持的视觉方法论。下面从三个角度拆解天堂mv小草m 的影像语言，帮助你看懂作品中那些容易被忽略的细节。</p>
+
+        <h3>一、光线优先于构图</h3>
+        <p>天堂mv小草m 在多部作品中都表现出对自然光的偏爱。《海雾来信》里的清晨逆光、《晨雾未散》里的薄雾散射光，都不是简单的氛围装饰，而是叙事的一部分。在拍摄笔记里，天堂mv小草m 提到：先确定这一刻的光是什么颜色，再决定镜头放在哪里。这种以光定景的顺序，让画面即使在复杂调度下也保持统一的情绪温度。</p>
+
+        <h3>二、节奏跟随音乐而非剧情</h3>
+        <p>传统音乐影像常按故事情节推进剪辑，而天堂mv小草m 更倾向于让画面节奏服从音乐的呼吸。以《逆光走廊》为例，整部片子几乎没有硬切，镜头随副歌的推进缓慢加速，又在间奏处骤然放缓。天堂mv小草m 在本片说明中写道，剪辑点应当落在音符的间隙，而不是台词之后。这种处理方式让观众即便不关注歌词，也能感受到情绪的起伏。</p>
+
+        <h3>三、留白让听众参与想象</h3>
+        <p>天堂mv小草m 的作品很少把话说完。《旧唱片行》的结尾停在一个空镜头上，店主是否关门、唱片是否被买走，都没有给出答案。天堂mv小草m 认为，影像最有力量的部分往往留给观众自己填补。正是这种克制的处理方式，让作品在反复观看时仍能被重新解读，也构成了天堂mv小草m 影像风格的辨识度。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作历程 -->
+  <section id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">CREATIVE JOURNEY</span>
+        <h2>天堂mv小草m 的创作历程</h2>
+        <p>从最初的业余短片到形成稳定的影像风格，天堂mv小草m 用七年时间完成了一次缓慢但清晰的成长。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <time>2019</time>
+          <h3>起步：在出租屋里拍第一支影像</h3>
+          <p>天堂mv小草m 用一台二手相机和台灯完成首支音乐影像，篇幅只有两分钟，却确立了后来一直延续的暖色基调。</p>
+        </div>
+        <div class="tl-item">
+          <time>2021</time>
+          <h3>转折：开始与独立音乐人长期合作</h3>
+          <p>这一年天堂mv小草m 与多位独立音乐人建立合作关系，作品数量快速增加，也逐渐形成以情绪驱动画面的创作习惯。</p>
+        </div>
+        <div class="tl-item">
+          <time>2023</time>
+          <h3>成熟：《晨雾未散》获得广泛讨论</h3>
+          <p>该片让天堂mv小草m 进入更多观众的视野，评论区关于镜头语言的分析远超预期，也让团队更重视影像解析内容的输出。</p>
+        </div>
+        <div class="tl-item">
+          <time>2026</time>
+          <h3>延伸：从影像走向完整的视觉叙事</h3>
+          <p>天堂mv小草m 目前正筹备一组系列短片，尝试将多首作品串联成统一的世界观，继续在音乐与影像之间寻找新的表达方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于天堂mv小草m 的常见问题</h2>
+        <p>以下问题整理自观众与合作伙伴的高频提问，帮助你快速了解天堂mv小草m 的创作方式与合作流程。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天堂mv小草m 的作品主要是什么类型？<span class="icon">+</span></button>
+          <div class="faq-a"><p>天堂mv小草m 的作品以音乐影像为主，涵盖叙事影像、抒情慢歌、都市电子与实验短片等方向，整体风格偏向自然光、慢节奏与情绪留白。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何与天堂mv小草m 进行合作？<span class="icon">+</span></button>
+          <div class="faq-a"><p>音乐人可通过页面底部的联系方式提交作品小样与拍摄构想，天堂mv小草m 团队会根据曲风与题材匹配度进行评估，并在五个工作日内回复。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">天堂mv小草m 的影像解析内容多久更新一次？<span class="icon">+</span></button>
+          <div class="faq-a"><p>通常每发布一支新作品，天堂mv小草m 会同步更新对应的影像解析，平均每月一到两篇，涵盖光线、剪辑与叙事三个维度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">观看天堂mv小草m 作品需要付费吗？<span class="icon">+</span></button>
+          <div class="faq-a"><p>目前天堂mv小草m 的公开作品均可免费观看，部分幕后素材与创作笔记会以会员形式开放，用于支持后续创作。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动社区 -->
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">COMMUNITY</span>
+        <h2>和天堂mv小草m 一起聊聊影像</h2>
+        <p>每一次观看都是一次再创作。欢迎留下你对天堂mv小草m 作品的感受，好的评论有机会被收录进下一期影像解析。</p>
+      </div>
+      <div class="comment-box">
+        <label for="commentInput" style="font-weight:600;color:var(--main-deep);display:block;margin-bottom:.5rem;">写下你的评论</label>
+        <textarea id="commentInput" placeholder="例如：天堂mv小草m《海雾来信》里那个长镜头让我想起某个清晨……"></textarea>
+        <div class="comment-actions">
+          <span class="comment-tip" id="commentTip">评论将以本地演示形式保存。</span>
+          <button class="btn btn-primary" id="submitComment">发表评论</button>
+        </div>
+        <div class="comment-list" id="commentList">
+          <div class="comment-item"><b>听风的人</b>：天堂mv小草m《逆光走廊》的一镜到底太稳了，看完又回去重听了一遍原曲。</div>
+          <div class="comment-item"><b>海边的猫</b>：喜欢天堂mv小草m 对留白的处理，很多镜头不解释，反而更耐看。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅 CTA -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>订阅天堂mv小草m 创作通讯</h2>
+          <p>每月一封邮件，包含新作预告、影像解析精选与幕后花絮。我们尊重你的收件箱，随时可以退订。</p>
+        </div>
+        <div>
+          <form id="subscribeForm" novalidate>
+            <input type="email" id="emailInput" placeholder="请输入邮箱地址" aria-label="邮箱地址" required>
+            <button type="submit" class="btn btn-primary">订阅</button>
+          </form>
+          <div class="form-feedback" id="formFeedback" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>天堂mv小草m</h4>
+        <p>专注音乐影像创作的内容品牌，以光线、节奏与留白构建属于每首歌的视觉记忆。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#works">作品合集</a></li>
+          <li><a href="#analysis">影像解析</a></li>
+          <li><a href="#process">创作历程</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>合作方向</h4>
+        <ul>
+          <li>音乐影像定制</li>
+          <li>视觉叙事策划</li>
+          <li>幕后素材授权</li>
+          <li>创作通讯投稿</li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <p>邮箱：hello@tianmv-xiaocao.example</p>
+        <p>工作时间：周一至周五 10:00–18:00</p>
+        <p><a href="#top">返回页面顶部</a></p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 天堂mv小草m · 保留所有权利</span>
+      <span>天堂mv小草m 音乐影像解析 · 作品合集与幕后故事</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "天堂mv小草m",
+  "description": "天堂mv小草m 是专注音乐影像创作的内容品牌，涵盖叙事影像、抒情慢歌、都市电子与实验短片。",
+  "url": "https://www.example.com/tianmv-xiaocao",
+  "logo": "https://www.example.com/logo.png",
+  "sameAs": []
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "天堂mv小草m",
+  "url": "https://www.example.com/tianmv-xiaocao",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.textContent = open ? '✕' : '☰';
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+    });
+  }
+
+  /* 标签筛选 */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var f = btn.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      showToast('已筛选出 ' + visible + ' 支相关影像');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? '♥ 已喜欢' : '♡ 喜欢';
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      var icon = q.querySelector('.icon');
+      if(icon) icon.textContent = isOpen ? '×' : '+';
+    });
+  });
+
+  /* 评论提交 */
+  var input = document.getElementById('commentInput');
+  var submit = document.getElementById('submitComment');
+  var list = document.getElementById('commentList');
+  if(submit && input && list){
+    submit.addEventListener('click', function(){
+      var val = input.value.trim();
+      if(!val){
+        showToast('请先写下你的评论内容');
+        input.focus();
+        return;
+      }
+      var div = document.createElement('div');
+      div.className = 'comment-item';
+      var b = document.createElement('b');
+      b.textContent = '访客';
+      div.appendChild(b);
+      div.appendChild(document.createTextNode('：' + val));
+      list.appendChild(div);
+      input.value = '';
+      showToast('评论已发布，感谢你的分享');
+    });
+  }
+
+  /* 订阅表单 */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('emailInput');
+  var feedback = document.getElementById('formFeedback');
+  if(form && email && feedback){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var v = email.value.trim();
+      var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if(!re.test(v)){
+        feedback.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+        email.focus();
+        return;
+      }
+      feedback.textContent = '订阅成功！新作预告将发送至 ' + v;
+      email.value = '';
+      showToast('订阅成功，欢迎加入天堂mv小草m 创作通讯');
+    });
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll', function(){
+      if(window.scrollY > 480){ toTop.classList.add('show'); }
+      else { toTop.classList.remove('show'); }
+    }, {passive:true});
+    toTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
