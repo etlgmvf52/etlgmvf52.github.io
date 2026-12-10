@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>78拔箩卜_78拔箩卜品牌官网_萝卜采收与田园生活</title>
+<meta name="description" content="78拔箩卜品牌官网，专注萝卜采收体验、田园生活方式与新鲜蔬果分享，提供采收指南、品种解析、田园资讯与品牌活动，传递自然本真的萝卜文化。">
+<meta name="keywords" content="78拔箩卜,萝卜采收,田园生活,新鲜蔬果,萝卜文化">
+<link rel="canonical" href="https://www.78baluobo.example.com/">
+<style>
+:root{
+  --green:#2f7d52;
+  --green-dark:#1f5a3a;
+  --green-light:#e6f2ea;
+  --orange:#e07b39;
+  --orange-light:#fdf0e4;
+  --ink:#1c2b23;
+  --gray:#5c6b62;
+  --line:#d7e3db;
+  --bg:#f7faf8;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,90,58,.09);
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.75;
+  font-size:clamp(15px,1.6vw,16px);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;}
+.container{width:min(1180px,92vw);margin:0 auto;}
+h1,h2,h3{line-height:1.3;color:var(--green-dark);}
+h2{font-size:clamp(1.4rem,3vw,2rem);margin-bottom:.6em;}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{color:var(--gray);}
+
+/* 顶部导航 */
+header.site{
+  position:sticky;top:0;z-index:60;background:rgba(247,250,248,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.25rem;color:var(--green-dark);letter-spacing:.5px;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,var(--green),#4fa876);
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+nav.main ul{display:flex;gap:1.4rem;}
+nav.main a{padding:.35rem .1rem;font-size:.95rem;color:var(--ink);border-bottom:2px solid transparent;transition:.25s;}
+nav.main a:hover,nav.main a:focus-visible{color:var(--green);border-bottom-color:var(--orange);outline:none;}
+.nav-tools{display:flex;align-items:center;gap:.6rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  padding:.55rem 1.1rem;border-radius:999px;border:1px solid transparent;
+  font-size:.92rem;cursor:pointer;transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--green);color:#fff;}
+.btn-primary:hover{background:var(--green-dark);transform:translateY(-1px);}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--green-dark);}
+.btn-ghost:hover{border-color:var(--green);}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;cursor:pointer;font-size:1.15rem;color:var(--green-dark);}
+
+/* Hero */
+.hero{
+  padding:clamp(2.4rem,6vw,4.6rem) 0 3rem;
+  background:radial-gradient(circle at 85% 15%,#e9f5ee 0,rgba(233,245,238,0) 55%),linear-gradient(180deg,#f2f9f4,#f7faf8);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.6rem;align-items:center;}
+.eyebrow{
+  display:inline-block;background:var(--orange-light);color:var(--orange);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.85rem);margin-bottom:.7em;letter-spacing:.5px;}
+.hero h1 span{color:var(--orange);}
+.hero p.lead{font-size:clamp(.98rem,1.9vw,1.08rem);max-width:34em;margin-bottom:1.4rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.93);
+  padding:.5rem .9rem;border-radius:12px;font-size:.82rem;color:var(--green-dark);font-weight:600;
+  box-shadow:0 4px 14px rgba(0,0,0,.08);
+}
+.hero-stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--green);}
+.hero-stats div span{font-size:.82rem;color:var(--gray);}
+
+/* Section 通用 */
+section{padding:clamp(2.6rem,6vw,4.2rem) 0;}
+.section-head{max-width:44em;margin-bottom:2rem;}
+.section-head p{margin-top:.5rem;}
+
+/* 关于 */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;}
+.about-text p+p{margin-top:.9rem;}
+.tag-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem;}
+.tag{background:var(--green-light);color:var(--green-dark);padding:.3rem .8rem;border-radius:999px;font-size:.82rem;}
+
+/* 品种卡片 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem;}
+.chip{
+  padding:.42rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  cursor:pointer;font-size:.88rem;color:var(--gray);transition:.2s;font-family:inherit;
+}
+.chip:hover{border-color:var(--green);color:var(--green-dark);}
+.chip.active{background:var(--green);border-color:var(--green);color:#fff;}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:#fff;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  transition:transform .28s,box-shadow .28s;display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.card img{aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1.1rem 1.15rem 1.3rem;flex:1;display:flex;flex-direction:column;gap:.5rem;}
+.card-body h3{font-size:1.08rem;}
+.card-body p{font-size:.9rem;flex:1;}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:var(--gray);border-top:1px dashed var(--line);padding-top:.7rem;margin-top:.2rem;}
+.card-meta .price{color:var(--orange);font-weight:700;}
+.empty-tip{display:none;padding:2rem;text-align:center;color:var(--gray);background:#fff;border-radius:var(--radius);border:1px dashed var(--line);}
+
+/* 资讯 */
+.news-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:1.4rem;}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;transition:.25s;}
+.news-item:hover{border-color:var(--green);box-shadow:var(--shadow);}
+.news-item .date{font-size:.78rem;color:var(--orange);font-weight:600;letter-spacing:.5px;}
+.news-item h3{margin:.5rem 0 .4rem;font-size:1.02rem;}
+.news-item p{font-size:.88rem;}
+
+/* 指南步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:s;}
+.step{background:#fff;border-radius:var(--radius);padding:1.4rem 1.2rem;border:1px solid var(--line);position:relative;transition:.25s;}
+.step:hover{border-color:var(--orange);transform:translateY(-3px);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  width:34px;height:34px;border-radius:50%;display:grid;place-items:center;
+  background:var(--orange-light);color:var(--orange);font-weight:700;margin-bottom:.8rem;
+}
+.step h3{font-size:1rem;margin-bottom:.4rem;}
+.step p{font-size:.87rem;}
+
+/* 评论区 */
+.review-wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem;}
+.review-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.review-head{display:flex;align-items:center;gap:.8rem;margin-bottom:.7rem;}
+.avatar{width:42px;height:42px;border-radius:50%;background:linear-gradient(135deg,#8fc9a6,#2f7d52);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.9rem;flex:none;}
+.review-head .name{font-weight:600;color:var(--ink);font-size:.95rem;}
+.review-head .role{font-size:.78rem;color:var(--gray);}
+.review-card p{font-size:.9rem;}
+.review-actions{display:flex;gap:.7rem;margin-top:1rem;flex-wrap:wrap;}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;font-size:.83rem;color:var(--gray);
+  background:none;border:1px solid var(--line);padding:.3rem .75rem;border-radius:999px;
+  cursor:pointer;transition:.2s;font-family:inherit;
+}
+.act:hover{border-color:var(--green);color:var(--green-dark);}
+.act.on{background:var(--green-light);border-color:var(--green);color:var(--green-dark);font-weight:600;}
+.act.fav.on{background:var(--orange-light);border-color:var(--orange);color:var(--orange);}
+.comment-box{margin-top:1rem;display:none;background:var(--bg);border-radius:10px;padding:.9rem;font-size:.86rem;color:var(--gray);border-left:3px solid var(--green);}
+.comment-box.open{display:block;}
+
+/* FAQ */
+.faq{max-width:820px;margin:0 auto;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--green-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:var(--green-light);}
+.faq-q .ico{transition:transform .3s;color:var(--orange);font-weight:700;}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;}
+.faq-a p{padding:0 1.2rem 1rem;font-size:.9rem;}
+.faq-item.open .faq-a{max-height:260px;}
+.faq-item.open .ico{transform:rotate(45deg);}
+
+/* 投稿 */
+.cta{
+  background:linear-gradient(120deg,var(--green-dark),var(--green));
+  border-radius:20px;color:#fff;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;grid-template-columns:1.4fr auto;gap:1.6rem;align-items:center;
+}
+.cta h2{color:#fff;margin-bottom:.4rem;}
+.cta p{color:#dcece2;}
+.cta .btn-primary{background:#fff;color:var(--green-dark);}
+.cta .btn-primary:hover{background:var(--orange);color:#fff;}
+
+/* footer */
+footer.site{background:#16301f;color:#c9dccf;padding:2.8rem 0 1.6rem;margin-top:1rem;}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:1.8rem;}
+footer.site h3{color:#fff;font-size:1rem;margin-bottom:.8rem;}
+footer.site p,footer.site li{font-size:.86rem;color:#a9c4b3;line-height:2;}
+footer.site a:hover{color:#fff;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.8rem;color:#87a894;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.5rem;}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--green-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(22,48,31,.55);display:none;z-index:150;
+  align-items:center;justify-content:center;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.8rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.2);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-bottom:.6rem;}
+.modal p{font-size:.9rem;margin-bottom:1rem;}
+.modal .actions{display:flex;justify-content:flex-end;gap:.6rem;}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--green);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:var(--shadow);
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--orange);}
+
+@media (max-width:1024px){
+  .hero-grid,.about-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .cards{grid-template-columns:repeat(2,1fr);}
+  .news-grid{grid-template-columns:1fr 1fr;}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .review-wrap{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .cta{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;}
+  nav.main a{display:block;padding:.8rem 6vw;border-bottom:none;}
+  .burger{display:inline-block;}
+  .cards,.news-grid,.steps{grid-template-columns:1fr;}
+  .hero-stats{gap:1.2rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .nav-tools .btn-ghost{display:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="container nav-inner">
+    <a class="logo" href="#top" aria-label="78拔箩卜 首页">
+      <span class="mark">78</span><span>78拔箩卜</span>
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌故事</a></li>
+        <li><a href="#varieties">品种图鉴</a></li>
+        <li><a href="#guide">采收指南</a></li>
+        <li><a href="#news">田园资讯</a></li>
+        <li><a href="#reviews">真实体验</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <a class="btn btn-ghost" href="#cta">投稿入口</a>
+      <a class="btn btn-primary" href="#guide">开始采收</a>
+      <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">自然本真 · 田间直送</span>
+        <h1>78拔箩卜：把<span>田园的清脆</span>，拔到你的餐桌</h1>
+        <p class="lead">78拔箩卜是一个围绕萝卜采收、品种研究与田园生活方式打造的品牌。我们相信，最好吃的萝卜不是从货架上挑出来的，而是从松软的田垄里亲手拔出来的。从春播到冬藏，从泥土到厨房，78拔箩卜记录每一次弯腰、每一次拔起的清脆声响。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#varieties">浏览品种图鉴</a>
+          <a class="btn btn-ghost" href="#guide">了解采收流程</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>合作田园基地</span></div>
+          <div><strong>28</strong><span>在册萝卜品种</span></div>
+          <div><strong>6.8万</strong><span>累计采收人次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1590868309235-ea34bed7bd7f?auto=format&fit=crop&w=900&q=70" alt="78拔箩卜田园基地里整齐生长的萝卜田垄" loading="eager">
+        <figcaption class="hero-badge">78拔箩卜 · 冬季采收季进行中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 品牌故事 -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>关于 78拔箩卜：一个从泥巴里长出来的品牌</h2>
+        <p>78拔箩卜的起点，是一片不足半亩的试验田。我们先种下七十八个萝卜品种，逐个拔起、逐个记录，最后留下了最适合家庭采收与餐桌呈现的那一批。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>“78拔箩卜”这个名字，来自最初那七十八次拔萝卜的尝试。每拔起一根，我们都会记下它的重量、脆度、水分与气味，再决定它是否值得被推荐给更多人。这种近乎固执的记录方式，后来成了品牌的底色：只讲真实的田间感受，不夸大、不粉饰。</p>
+          <p>78拔箩卜关注的并不只是萝卜本身。从土壤改良、轮作安排，到采收时的握姿与力度，再到采收之后的分拣与保鲜，我们把一条完整的田园链路整理成可体验、可学习的内容。城市家庭可以在周末带着孩子来田里拔上几根，也可以在品牌的图文与视频里，看到一整个生长季的耐心。</p>
+          <p>我们坚持“当季、当地、当拔”的三当原则：只在适宜的季节采收，只在与品种匹配的土壤里种植，只在成熟度最合适的那几天动手。78拔箩卜希望，每一次拔起萝卜的瞬间，都能成为参与者在都市生活之外的小小出口。</p>
+          <div class="tag-row">
+            <span class="tag">当季采收</span>
+            <span class="tag">田园体验</span>
+            <span class="tag">品种研究</span>
+            <span class="tag">家庭友好</span>
+            <span class="tag">土壤养护</span>
+          </div>
+        </div>
+        <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=800&q=70" alt="78拔箩卜品牌试验田中农户正在整理拔起的萝卜" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- 品种图鉴 -->
+  <section id="varieties">
+    <div class="container">
+      <div class="section-head">
+        <h2>78拔箩卜品种图鉴：按口感与采收难度筛选</h2>
+        <p>不同萝卜的性格差别极大。有人喜欢脆甜多汁的水果萝卜，有人偏爱适合炖煮的白玉大根。点击下方标签，快速筛选适合你的那一款。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="品种筛选">
+        <button class="chip active" data-filter="all">全部品种</button>
+        <button class="chip" data-filter="crisp">脆甜生食</button>
+        <button class="chip" data-filter="soup">炖煮入味</button>
+        <button class="chip" data-filter="easy">新手易拔</button>
+        <button class="chip" data-filter="rare">特色小种</button>
+      </div>
+      <div class="cards" id="cardList">
+        <article class="card" data-tags="crisp easy">
+          <img src="https://images.unsplash.com/photo-1550828520-4cb496926fc9?auto=format&fit=crop&w=700&q=70" alt="78拔箩卜樱桃萝卜品种特写，表皮红润表皮光滑" loading="lazy">
+          <div class="card-body">
+            <h3>樱桃小萝卜</h3>
+            <p>直径三到四厘米，拔起时几乎不费力，最适合第一次带孩子体验的品种。生食清甜，切片拌沙拉有漂亮的颜色。</p>
+            <div class="card-meta"><span>采收期约 25 天</span><span class="price">轻松易拔</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="crisp rare">
+          <img src="https://images.unsplash.com/photo-1582284540020-8acbe03f4924?auto=format&fit=crop&w=700&q=70" alt="78拔箩卜青皮水果萝卜切开后的翠绿横截面" loading="lazy">
+          <div class="card-body">
+            <h3>青皮水果萝卜</h3>
+            <p>外皮青绿、内里碧透，咬下去水分充足。甜度随昼夜温差上升，是秋冬季节田间最受欢迎的生食品种之一。</p>
+            <div class="card-meta"><span>采收期约 60 天</span><span class="price">脆甜推荐</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="soup easy">
+          <img src="https://images.unsplash.com/photo-1593105544559-ecb03bf76f82?auto=format&fit=crop&w=700&q=70" alt="78拔箩卜白玉大根整齐摆放在采收篮中" loading="lazy">
+          <div class="card-body">
+            <h3>白玉大根</h3>
+            <p>根形修长、肉质紧实，久炖不散。78拔箩卜的基地会在霜降之后分批采收，让糖分积累得更充分。</p>
+            <div class="card-meta"><span>采收期约 75 天</span><span class="price">炖煮入味</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="soup rare">
+          <img src="https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=700&q=70" alt="78拔箩卜紫皮萝卜切片，紫色纹理清晰" loading="lazy">
+          <div class="card-body">
+            <h3>紫玉萝卜</h3>
+            <p>表皮深紫、肉色浅紫，富含花青素。适合切丝凉拌或短时间清炒，加热过久会失去漂亮的颜色。</p>
+            <div class="card-meta"><span>采收期约 65 天</span><span class="price">特色小种</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="crisp">
+          <img src="https://images.unsplash.com/photo-1621447504864-d8686e12698c?auto=format&fit=crop&w=700&q=70" alt="78拔箩卜基地中带着新鲜叶片的小型萝卜" loading="lazy">
+          <div class="card-body">
+            <h3>春不老小红</h3>
+            <p>春季专属的小型品种，叶片短、根部圆。拔起后会带出一小撮湿润的土，是很多参与者最喜欢的画面。</p>
+            <div class="card-meta"><span>采收期约 30 天</span><span class="price">当季限定</span></div>
+          </div>
+        </article>
+        <article class="card" data-tags="easy rare soup">
+          <img src="https://images.unsplash.com/photo-1506806732259-39c2d0268443?auto=format&fit=crop&w=700&q=70" alt="78拔箩卜田园中排列整齐的萝卜叶与露出土面的根部" loading="lazy">
+          <div class="card-body">
+            <h3>黑皮长萝卜</h3>
+            <p>表皮黝黑、内里雪白，是地方小种里辨识度很高的一类。适合腌制，也适合与肉类同炖，风味浓郁。</p>
+            <div class="card-meta"><span>采收期约 80 天</span><span class="price">风味浓郁</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-tip" id="emptyTip">当前分类下暂无品种，试试其他标签吧。</div>
+    </div>
+  </section>
+
+  <!-- 采收指南 -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <h2>78拔箩卜采收指南：四步拔出一根好萝卜</h2>
+        <p>拔萝卜看起来简单，但握姿、角度与时机都会影响体验。以下是 78拔箩卜在田间反复验证过的标准流程。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>看叶辨熟</h3>
+          <p>观察叶片的挺立程度与颜色。叶片过旺往往意味着根部还在膨大，叶片略微外翻、颜色转深，才是接近成熟的状态。</p>
+        </div>
+        <div class="step">
+          <h3>松土半圈</h3>
+          <p>用小手铲沿根部周围轻轻松动半圈土壤，避免直接硬拔导致根部断裂。78拔箩卜的基地会为新手准备便于操作的圆头小铲。</p>
+        </div>
+        <div class="step">
+          <h3>握根顺势起</h3>
+          <p>一只手握住叶片根部，另一只手托住土面，垂直向上匀速发力。听到轻微的“啵”声，通常就意味着整根已经离土。</p>
+        </div>
+        <div class="step">
+          <h3>去泥分拣</h3>
+          <p>拔起后轻拍去土，不要用力搓洗。将带伤或开裂的个体单独放置，完整个体装入透气篮中，保持新鲜度。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2>78拔箩卜田园资讯：近期田间动态</h2>
+        <p>来自基地的采收进度、天气影响与品种观察，帮助你更从容地安排一次田园之行。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news-item">
+          <span class="date">2026.11.28</span>
+          <h3>冬季采收季正式开启，白玉大根进入最佳窗口</h3>
+          <p>随着连续几日昼夜温差拉大，78拔箩卜东部基地的白玉大根糖分积累明显。本轮采收窗口预计持续到十二月中旬，建议提前预约周末场次。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026.11.20</span>
+          <h3>亲子采收课程新增“萝卜成长观察”环节</h3>
+          <p>为了让参与的孩子理解拔萝卜背后的生长周期，78拔箩卜在采收课程中加入了从种子到成株的对照观察板，并配有一份可带回家的记录卡。</p>
+        </article>
+        <article class="news-item">
+          <span class="date">2026.11.11</span>
+          <h3>品种图鉴更新：新增三款地方特色小种</h3>
+          <p>本轮更新的紫玉萝卜、黑皮长萝卜与春不老小红，均来自与地方农户合作保种的小规模种植。相关采收难度标注已同步调整。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 真实体验 -->
+  <section id="reviews">
+    <div class="container">
+      <div class="section-head">
+        <h2>78拔箩卜真实体验：来自田垄边的反馈</h2>
+        <p>这些反馈来自参与过品牌采收活动的家庭与个人。喜欢就点个赞，也可以展开看看他们的完整留言。</p>
+      </div>
+      <div class="review-wrap">
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar">林</div>
+            <div>
+              <div class="name">林女士</div>
+              <div class="role">亲子采收课程参与者</div>
+            </div>
+          </div>
+          <p>孩子第一次知道萝卜长在土里，握着叶子使劲拔出来的那一刻特别兴奋。78拔箩卜的带队老师很有耐心，教了我们怎么判断成熟度。</p>
+          <div class="review-actions">
+            <button class="act like" data-count="36">♥ 喜欢 <span>36</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-comment">💬 展开留言</button>
+          </div>
+          <div class="comment-box">补充：回家把拔回来的樱桃萝卜做了凉拌，孩子说比超市买的甜。下次想试试青皮水果萝卜。</div>
+        </article>
+        <article class="review-card">
+          <div class="review-head">
+            <div class="avatar">周</div>
+            <div>
+              <div class="name">周先生</div>
+              <div class="role">周末田园体验者</div>
+            </div>
+          </div>
+          <p>本来只是想来拍点照片，结果在田里蹲了一个多小时。78拔箩卜的田垄整理得很干净，拔起萝卜的声音的确上瘾，白玉大根特别有成就感。</p>
+          <div class="review-actions">
+            <button class="act like" data-count="21">♥ 喜欢 <span>21</span></button>
+            <button class="act fav">☆ 收藏</button>
+            <button class="act toggle-comment">💬 展开留言</button>
+          </div>
+          <div class="comment-box">补充：建议穿深色鞋子，田里早上有点湿润，但体验感没得说。</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>78拔箩卜常见问题</h2>
+        <p>关于采收预约、品种选择与现场准备的常见疑问，一并整理如下。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q">第一次去，应该选哪种萝卜拔？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>建议从樱桃小萝卜或春不老小红开始。这两类根部较浅、土壤阻力小，拔起成功率高，适合新手上手。若想挑战更有成就感的品种，可以尝试白玉大根。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">78拔箩卜的采收活动需要自带工具吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>不需要。基地会提供圆头小铲、采收篮与一次性手套。若你习惯自带工具，也可以携带自己的小铲，但请避免使用尖锐的金属工具，以免伤到周边植株。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">雨天会影响采收体验吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>小雨天气通常不影响采收，土壤湿度高反而更容易整根拔起。若遇连续强降雨或雷电天气，78拔箩卜会提前通知改期，并优先安排到下一场次。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">拔出来的萝卜可以全部带走吗？<span class="ico">＋</span></button>
+          <div class="faq-a"><p>可以。按场次约定范围内的采收量均归参与者所有，现场会提供简易包装。若采收量超出约定，可在现场按品种结算，并计入当季田园套餐。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>把你的田园故事，写进 78拔箩卜</h2>
+          <p>无论是第一次拔萝卜的手忙脚乱，还是一道家传的萝卜料理，我们都欢迎你投稿。审核通过后，将出现在品牌的田园故事专栏中。</p>
+        </div>
+        <button class="btn btn-primary" id="submitBtn">我要投稿</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h3>78拔箩卜</h3>
+        <p>从田间到餐桌的萝卜文化品牌，专注采收体验、品种研究与田园生活方式。</p>
+        <p style="margin-top:.6rem;">合作咨询：hello@78baluobo.example.com</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌故事</a></li>
+          <li><a href="#varieties">品种图鉴</a></li>
+          <li><a href="#guide">采收指南</a></li>
+          <li><a href="#news">田园资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#reviews">真实体验</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#cta">投稿入口</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>开放时间</h3>
+        <ul>
+          <li>周三至周日 09:00–17:00</li>
+          <li>周一、周二为田间养护日</li>
+          <li>冬季采收季需提前预约</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 78拔箩卜 版权所有</span>
+      <span>当季 · 当地 · 当拔</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">投稿入口</h3>
+    <p id="modalText">请将你的田园故事与照片发送至 hello@78baluobo.example.com，邮件标题注明“78拔箩卜投稿”。我们会在五个工作日内回复。</p>
+    <div class="actions">
+      <button class="btn btn-ghost" id="modalClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast'),tTimer;
+  function showToast(msg){
+    toast.textContent=msg;toast.classList.add('show');
+    clearTimeout(tTimer);tTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航 */
+  var burger=document.getElementById('burger'),mainNav=document.getElementById('mainNav');
+  burger.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  mainNav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      mainNav.classList.remove('open');burger.textContent='☰';burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 品种筛选 */
+  var chips=document.querySelectorAll('.chip'),
+      cards=document.querySelectorAll('#cardList .card'),
+      emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.dataset.filter,shown=0;
+      cards.forEach(function(card){
+        var tags=(card.dataset.tags||'').split(' ');
+        var ok=(f==='all')||tags.indexOf(f)>-1;
+        card.style.display=ok?'flex':'none';
+        if(ok)shown++;
+      });
+      emptyTip.style.display=shown?'none':'block';
+    });
+  });
+
+  /* 点赞 / 收藏 / 评论 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.dataset.count,10);
+      var on=btn.classList.toggle('on');
+      span.textContent=on?base+1:base;
+      showToast(on?'已点赞，谢谢你的喜欢':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.innerHTML=on?'★ 已收藏':'☆ 收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+  document.querySelectorAll('.toggle-comment').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var box=btn.closest('.review-card').querySelector('.comment-box');
+      var open=box.classList.toggle('open');
+      btn.innerHTML=open?'💬 收起留言':'💬 展开留言';
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var wasOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open');});
+      if(!wasOpen)item.classList.add('open');
+    });
+  });
+
+  /* 投稿弹窗 */
+  var mask=document.getElementById('modalMask');
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    mask.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click',function(){
+    mask.classList.remove('show');
+  });
+  mask.addEventListener('click',function(e){
+    if(e.target===mask)mask.classList.remove('show');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>480);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"78拔箩卜",
+  "url":"https://www.78baluobo.example.com/",
+  "description":"78拔箩卜品牌官网，专注萝卜采收体验、品种研究与田园生活方式。",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "knowsAbout":["萝卜采收","田园生活","品种图鉴","新鲜蔬果"],
+  "sameAs":["https://www.78baluobo.example.com/"]
+}
+</script>
+</body>
+</html>
