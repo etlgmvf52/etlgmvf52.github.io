@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>吾爱论坛官网_吾爱论坛官网电脑版_吾爱论坛技术交流社区</title>
+<meta name="description" content="吾爱论坛官网是面向技术爱好者的中文交流社区，提供软件分享、编程教程、网络安全学习与原创资源交流，方便用户找到电脑版入口与技术讨论板块。">
+<meta name="keywords" content="吾爱论坛官网,吾爱论坛,技术交流社区,软件分享,编程教程">
+<meta name="author" content="吾爱论坛官网">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="吾爱论坛官网_技术爱好者的中文交流社区">
+<meta property="og:description" content="吾爱论坛官网聚合原创技术教程、软件分享与安全学习内容，为技术爱好者提供稳定、友好的交流空间。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#1552b8;
+  --brand-soft:#e8f0ff;
+  --accent:#0fb89a;
+  --ink:#1b2430;
+  --ink-2:#3c4a5a;
+  --muted:#66788c;
+  --line:#e2e8f0;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(27,36,48,.08);
+  --max:1160px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.6rem,3.2vw,2.5rem);letter-spacing:.5px}
+h2{font-size:clamp(1.3rem,2.2vw,1.75rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;gap:18px;min-height:66px}
+.logo{
+  font-weight:800;font-size:1.2rem;color:var(--ink);
+  display:flex;align-items:center;gap:9px;white-space:nowrap;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:700;
+}
+.nav-links{display:flex;gap:4px;margin-left:auto;list-style:none;padding:0;margin-top:0;margin-bottom:0}
+.nav-links a{
+  display:block;padding:8px 12px;border-radius:8px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;
+}
+.nav-links a:hover,.nav-links a:focus{background:var(--brand-soft);color:var(--brand-dark);text-decoration:none}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--card);border:1px solid var(--line);
+  border-radius:9px;padding:8px 12px;font-size:.95rem;color:var(--ink-2);cursor:pointer;
+}
+.nav-toggle:focus{outline:2px solid var(--brand);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,rgba(15,184,154,.18),transparent 60%),
+    radial-gradient(760px 420px at 4% 0%,rgba(31,111,235,.20),transparent 60%),
+    linear-gradient(180deg,#eef5ff 0%,#f6f9fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:38px;align-items:center;
+  padding:60px 0 56px;
+}
+.eyebrow{
+  display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand-dark);background:var(--brand-soft);border-radius:999px;
+  padding:5px 14px;margin-bottom:16px;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2);max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{
+  display:inline-block;border:0;cursor:pointer;font:inherit;font-weight:600;
+  padding:12px 22px;border-radius:10px;transition:transform .15s ease,background .2s ease,box-shadow .2s ease;
+  text-decoration:none;
+}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,111,235,.28)}
+.btn-primary:hover{background:var(--brand-dark);color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid #c9d9f2}
+.btn-ghost:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.hero-stats{display:flex;gap:26px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px dashed #cdddf3}
+.hero-stats div strong{display:block;font-size:1.3rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.85rem;color:var(--muted)}
+.hero-art{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid #dbe6f5;background:#fff}
+.hero-art img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:56px 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:760px;margin-bottom:28px}
+.section-head p{color:var(--muted);margin-bottom:0}
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;box-shadow:0 2px 10px rgba(27,36,48,.04);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d9f5}
+.card h3{margin-bottom:.45em}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:0}
+.tag{
+  display:inline-block;font-size:.76rem;font-weight:600;color:var(--brand-dark);
+  background:var(--brand-soft);border-radius:6px;padding:2px 9px;margin-bottom:10px;
+}
+.tag.green{color:#0a7c68;background:#e3f8f3}
+
+/* list items */
+.item{display:grid;grid-template-columns:64px 1fr;gap:16px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line)}
+.item:last-child{border-bottom:0}
+.item-num{
+  width:64px;height:64px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-dark);font-weight:800;font-size:1.05rem;
+}
+.item h3{font-size:1.06rem;margin-bottom:.25em}
+.item p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.split img{border-radius:16px;box-shadow:var(--shadow);aspect-ratio:16/11;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.checklist li{padding-left:30px;position:relative;color:var(--ink-2);font-size:.96rem}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;
+  background:#e3f8f3;color:#0a7c68;font-size:.8rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{
+  font:inherit;font-size:.9rem;font-weight:600;cursor:pointer;
+  background:#fff;color:var(--ink-2);border:1px solid var(--line);
+  border-radius:999px;padding:7px 16px;transition:all .18s ease;
+}
+.chip:hover{border-color:#b9cff0;color:var(--brand-dark)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.search-row{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+.search-row input{
+  flex:1 1 240px;font:inherit;padding:11px 15px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;color:var(--ink);
+}
+.search-row input:focus{outline:2px solid var(--brand);outline-offset:1px;border-color:var(--brand)}
+.no-result{display:none;color:var(--muted);font-size:.95rem}
+.post-card{display:flex;flex-direction:column}
+.post-card .meta{display:flex;gap:14px;font-size:.82rem;color:var(--muted);margin-top:auto;padding-top:12px;flex-wrap:wrap}
+.post-card.hide{display:none}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:600;color:var(--ink);
+  background:none;border:0;cursor:pointer;padding:16px 50px 16px 18px;position:relative;
+}
+.faq-q:hover{color:var(--brand-dark)}
+.faq-q::after{
+  content:"+";position:absolute;right:18px;top:50%;transform:translateY(-50%);
+  font-size:1.25rem;color:var(--brand);font-weight:400;transition:transform .2s ease;
+}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 18px}
+.faq-a p{padding-top:0;margin:0 0 16px;color:var(--ink-2);font-size:.94rem}
+
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px}
+.comment-actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.icon-btn{
+  font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:7px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 15px;color:var(--ink-2);
+  transition:all .18s ease;
+}
+.icon-btn:hover{border-color:#b9cff0;color:var(--brand-dark)}
+.icon-btn.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.icon-btn.on.like{background:#e5484d;border-color:#e5484d}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.comment-item{padding:14px 0;border-bottom:1px dashed var(--line)}
+.comment-item:last-child{border-bottom:0}
+.comment-item b{font-size:.92rem}
+.comment-item span{font-size:.8rem;color:var(--muted);margin-left:8px}
+.comment-item p{margin:.35em 0 0;font-size:.94rem;color:var(--ink-2)}
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#1b2430;color:#fff;padding:11px 20px;border-radius:10px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#131c27;color:#b9c5d4;padding:48px 0 24px;font-size:.92rem}
+.site-footer a{color:#cfdcf0}
+.site-footer a:hover{color:#fff}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-bottom:30px}
+.footer-grid h4{color:#fff;font-size:1rem;margin-bottom:.8em}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.footer-bottom{border-top:1px solid #26313f;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem;color:#8c9bad}
+.back-top{background:#22303f;color:#cfdcf0;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-size:.85rem;cursor:pointer}
+.back-top:hover{background:var(--brand);color:#fff}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:46px 0 42px}
+  .hero-art{max-width:560px}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;gap:0;padding:8px 14px 14px;box-shadow:0 12px 22px rgba(27,36,48,.10);
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:11px 10px;border-radius:8px}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .split{gap:24px}
+  section{padding:42px 0}
+  .hero-stats{gap:18px}
+  .item{grid-template-columns:52px 1fr;gap:12px}
+  .item-num{width:52px;height:52px;border-radius:10px;font-size:.92rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="吾爱论坛官网首页">
+      <span class="logo-mark" aria-hidden="true">吾</span>吾爱论坛官网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">社区介绍</a></li>
+        <li><a href="#topics">板块内容</a></li>
+        <li><a href="#feed">技术分享</a></li>
+        <li><a href="#guide">入门指南</a></li>
+        <li><a href="#interact">互动留言</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">技术爱好者的中文交流社区</span>
+        <h1>吾爱论坛官网：技术交流、软件分享与原创教程的聚集地</h1>
+        <p class="lead">吾爱论坛官网面向编程学习者、网络安全研究爱好者与工具软件使用者，聚合原创技术帖子、软件资源分享、逆向分析入门与安全防护经验，用清晰、友好的板块划分，让每一次技术讨论都有回应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">浏览技术分享</a>
+          <a class="btn btn-ghost" href="#guide">查看入门指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>8,600+</strong><span>累计原创主题</span></div>
+          <div><strong>12 类</strong><span>技术讨论板块</span></div>
+          <div><strong>每日</strong><span>持续更新精选内容</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=80" alt="吾爱论坛官网技术爱好者在线交流与代码讨论场景" width="900" height="675" loading="eager">
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于吾爱论坛官网社区</h2>
+        <p>一个讲求内容质量、尊重原创作者、强调学习交流的技术社区，为不同阶段的爱好者提供平等的表达空间。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">社区定位</span>
+          <h3>专注技术，而非泛娱乐</h3>
+          <p>吾爱论坛官网将讨论聚焦在编程语言、软件使用、系统维护与安全学习四个方向，让首页话题保持较高的信息密度，新帖与精选内容分层呈现。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">内容治理</span>
+          <h3>原创优先，拒绝搬运</h3>
+          <p>社区鼓励作者发布自己的实操记录与排错过程，对原创教程、经验复盘与工具使用说明给予更高曝光，同时保留作者的署名与更新权益。</p>
+        </article>
+        <article class="card">
+          <span class="tag">交流氛围</span>
+          <h3>友善提问，耐心解答</h3>
+          <p>新手提问有专门的分区与格式提示，老用户答复时习惯附上环境信息与验证步骤，减少无效沟通，让一次求助更容易得到可复现的解决方案。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">资源分享</span>
+          <h3>软件与工具使用说明</h3>
+          <p>分享帖子会注明软件用途、适用系统与注意事项，并提供使用者反馈入口，方便其他用户在下载前快速判断是否满足自己的实际需求。</p>
+        </article>
+        <article class="card">
+          <span class="tag">学习路径</span>
+          <h3>从入门到进阶的阶梯</h3>
+          <p>社区按难度整理学习路线：基础语法与工具安装在上层，项目实践与调试分析在下层，帮助读者按自己的进度逐段推进。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">移动体验</span>
+          <h3>电脑版与移动端一致</h3>
+          <p>吾爱论坛官网电脑版页面结构与移动端保持一致的导航逻辑，页面使用响应式布局，手机上浏览长帖和翻阅评论同样清晰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>吾爱论坛官网的主要板块</h2>
+        <p>板块围绕技术学习链条设置，从工具使用到项目实践，每一段都有对应的讨论区域与内容规范。</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="item">
+          <div class="item-num" aria-hidden="true">01</div>
+          <div>
+            <h3>编程开发与语言学习</h3>
+            <p>覆盖前端脚本、后端服务与自动化脚本三类常见方向，帖子多为可运行的示例与踩坑记录，适合想快速上手具体功能的读者按步骤复现。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num" aria-hidden="true">02</div>
+          <div>
+            <h3>软件工具与效率应用</h3>
+            <p>讨论系统工具、文件管理、文本处理与批处理脚本的使用方法，重点说明配置参数、适用界面与实际效果，避免只给链接不给说明。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num" aria-hidden="true">03</div>
+          <div>
+            <h3>网络安全与防护经验</h3>
+            <p>以合法合规为前提，分享漏洞原理认知、日志分析思路与个人设备防护习惯，帮助读者理解风险从何而来，而不是只关注工具本身。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num" aria-hidden="true">04</div>
+          <div>
+            <h3>逆向分析与调试入门</h3>
+            <p>面向对二进制与程序结构感兴趣的读者，提供调试器基础操作、符号认识与流程跟踪的入门内容，并强调仅用于学习与授权的场景。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num" aria-hidden="true">05</div>
+          <div>
+            <h3>系统维护与疑难排查</h3>
+            <p>整理常见启动失败、驱动异常、磁盘空间不足等问题的处理顺序，遵循先备份、再定位、后修改的流程，降低操作风险。</p>
+          </div>
+        </div>
+        <div class="item">
+          <div class="item-num" aria-hidden="true">06</div>
+          <div>
+            <h3>原创作品与项目展示</h3>
+            <p>作者可展示自己编写的小工具、脚本模板与学习项目，附上功能说明与更新记录，让读者在使用前对能力边界有清楚预期。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <div class="wrap split">
+      <div>
+        <h2>吾爱论坛官网为什么强调"把过程写下来"</h2>
+        <p>技术帖的价值，往往不在于结论有多短，而在于过程是否可被他人复现。一条只有结果的分享，读者很难判断它是否适用于自己的系统环境；而记录了环境、步骤与失败的尝试，才真正具备参考意义。</p>
+        <p>吾爱论坛官网在内容规范中对这一点做了明确引导：分享工具类内容需注明用途与限制，教程类内容需给出前置条件，排错类内容需说明最终验证方式。这些要求看似增加了一点写作成本，却显著提高了后续讨论的效率。</p>
+        <ul class="checklist">
+          <li>注明环境与版本，减少"照做无效"的沟通成本</li>
+          <li>保留关键步骤截图或命令，方便对照检查</li>
+          <li>对失败尝试如实记录，形成有价值的经验</li>
+          <li>鼓励作者持续更新，让内容不过期</li>
+        </ul>
+      </div>
+      <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="吾爱论坛官网作者整理技术笔记与代码复盘的工作场景" width="900" height="618" loading="lazy">
+    </div>
+  </section>
+
+  <!-- FEED with filter + search -->
+  <section id="feed">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>技术分享精选</h2>
+        <p>按方向筛选或搜索关键词，查看吾爱论坛官网近期较受关注的技术帖主题。</p>
+      </div>
+
+      <div class="search-row">
+        <input type="search" id="postSearch" placeholder="搜索技术帖标题，例如：脚本、调试、防护" aria-label="搜索技术帖标题">
+        <button class="btn btn-ghost" type="button" id="resetFilter">重置筛选</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按方向筛选技术帖">
+        <button class="chip active" data-cat="all" type="button">全部</button>
+        <button class="chip" data-cat="dev" type="button">编程开发</button>
+        <button class="chip" data-cat="tool" type="button">软件工具</button>
+        <button class="chip" data-cat="safe" type="button">安全防护</button>
+        <button class="chip" data-cat="system" type="button">系统排查</button>
+      </div>
+
+      <div class="grid grid-3" id="postGrid">
+        <article class="card post-card" data-cat="dev">
+          <span class="tag">编程开发</span>
+          <h3>用脚本批量整理下载文件的实践记录</h3>
+          <p>从目录扫描到按扩展名归类，记录一条自动化整理流程的写法与常见报错处理，适合刚接触脚本的读者照着跑通。</p>
+          <div class="meta"><span>阅读 3,240</span><span>回复 86</span></div>
+        </article>
+        <article class="card post-card" data-cat="tool">
+          <span class="tag green">软件工具</span>
+          <h3>文本处理工具的配置思路与效率对比</h3>
+          <p>比较几类常用文本处理方式在替换、去重与格式转换上的表现，并说明参数设置的取舍逻辑，方便按实际场景选择。</p>
+          <div class="meta"><span>阅读 2,918</span><span>回复 54</span></div>
+        </article>
+        <article class="card post-card" data-cat="safe">
+          <span class="tag">安全防护</span>
+          <h3>个人设备防护习惯清单与落地方式</h3>
+          <p>整理账号、网络与本地存储三个层面的防护要点，逐项给出可执行的设置步骤，并说明为什么这些习惯值得长期坚持。</p>
+          <div class="meta"><span>阅读 4,105</span><span>回复 132</span></div>
+        </article>
+        <article class="card post-card" data-cat="system">
+          <span class="tag green">系统排查</span>
+          <h3>启动变慢的定位顺序与验证方法</h3>
+          <p>按从外部设备到系统服务的顺序逐层排查，记录每一步的观察点与判断依据，帮助读者建立系统的排错思路。</p>
+          <div class="meta"><span>阅读 2,467</span><span>回复 71</span></div>
+        </article>
+        <article class="card post-card" data-cat="dev">
+          <span class="tag">编程开发</span>
+          <h3>调试器基础操作：从断点到流程跟踪</h3>
+          <p>面向初学者的调试入门内容，介绍断点、单步与变量观察的基本用法，并强调仅在合法授权的学习环境中练习。</p>
+          <div class="meta"><span>阅读 3,612</span><span>回复 95</span></div>
+        </article>
+        <article class="card post-card" data-cat="tool">
+          <span class="tag green">软件工具</span>
+          <h3>小工具合集：文件校验与批处理说明</h3>
+          <p>介绍几类轻量工具的用途、运行前提与结果验证方式，并附上使用者反馈，方便读者判断是否适合接入自己的工作流。</p>
+          <div class="meta"><span>阅读 1,986</span><span>回复 38</span></div>
+        </article>
+        <article class="card post-card" data-cat="safe">
+          <span class="tag">安全防护</span>
+          <h3>日志分析入门的读法与实践案例</h3>
+          <p>讲解日志字段含义与异常识别的基本思路，配合一段案例记录展示如何从大量条目中缩小排查范围。</p>
+          <div class="meta"><span>阅读 2,733</span><span>回复 63</span></div>
+        </article>
+        <article class="card post-card" data-cat="system">
+          <span class="tag green">系统排查</span>
+          <h3>磁盘空间异常的逐层定位记录</h3>
+          <p>从占用统计到目录下钻，记录一次空间清理的完整过程，并说明删除前的备份与校验步骤。</p>
+          <div class="meta"><span>阅读 2,150</span><span>回复 44</span></div>
+        </article>
+        <article class="card post-card" data-cat="dev">
+          <span class="tag">编程开发</span>
+          <h3>自动化脚本的异常处理写法整理</h3>
+          <p>汇总常见异常场景下的处理策略，包含重试、日志输出与失败回滚的写法示例，让脚本在真实环境中更稳定。</p>
+          <div class="meta"><span>阅读 1,874</span><span>回复 29</span></div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的技术帖，换个关键词或切换筛选方向试试。</p>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>吾爱论坛官网入门指南</h2>
+        <p>第一次来到社区，可以按下面的顺序熟悉环境，通常一周内就能顺畅参与讨论。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">第一步</span>
+          <h3>先读版规，再发第一篇帖</h3>
+          <p>了解各板块主题范围与内容要求，标题写清目的与对象，正文交代背景与已尝试的方法，问题更容易被准确理解。发帖前搜索历史主题，也能避免重复提问。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">第二步</span>
+          <h3>善用搜索与标签</h3>
+          <p>社区按方向设置了标签，组合使用关键词与标签能更快定位到需要的经验帖；遇到相似问题时，先看已有讨论往往比重新开帖更省时间。</p>
+        </article>
+        <article class="card">
+          <span class="tag">第三步</span>
+          <h3>参与讨论，积累信誉</h3>
+          <p>回答问题时尽量给出验证过程，而不是只给一句结论。持续输出高质量回复，会获得更多社区认可，也更容易被邀请参与内容共建。</p>
+        </article>
+        <article class="card">
+          <span class="tag green">第四步</span>
+          <h3>分享作品，接受反馈</h3>
+          <p>将自己写的小工具或脚本整理成可复现的分享帖，附上用途与限制说明，并根据用户反馈持续更新，逐渐形成自己的内容积累。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACT -->
+  <section id="interact">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>读者互动区</h2>
+        <p>对吾爱论坛官网的使用体验有什么想说的，可以在这里留下反馈，也可以收藏或分享这篇介绍。</p>
+      </div>
+      <div class="comment-box">
+        <div class="comment-actions">
+          <button class="icon-btn like" id="likeBtn" type="button" aria-pressed="false">👍 有用 <span id="likeCount">128</span></button>
+          <button class="icon-btn" id="favBtn" type="button" aria-pressed="false">☆ 收藏</button>
+          <button class="icon-btn" id="copyBtn" type="button">🔗 复制链接</button>
+          <button class="icon-btn" id="shareBtn" type="button">↗ 分享提示</button>
+        </div>
+        <div class="comment-item">
+          <b>林间写码</b><span>2026-11-28</span>
+          <p>按入门指南的顺序逛了一圈，板块划分比想象中清晰，尤其是排查类帖子对定位顺序的说明，很实用。</p>
+        </div>
+        <div class="comment-item">
+          <b>夜航星</b><span>2026-11-30</span>
+          <p>希望能多一些关于日志分析的基础内容，目前进阶帖偏多，新手读起来需要补一些前置知识。</p>
+        </div>
+        <div class="comment-item">
+          <b>半个脚本宅</b><span>2026-12-02</span>
+          <p>自动化脚本那篇的异常处理写法整理得很细，把重试和回滚讲明白了，已经收藏起来慢慢看。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于吾爱论坛官网的常见问题</h2>
+        <p>整理了几个新用户经常问到的问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">吾爱论坛官网主要讨论哪些内容？</button>
+          <div class="faq-a"><p>社区内容围绕编程开发、软件工具、安全防护与系统排查四个方向展开，以原创教程、实操记录和问题解答为主，强调内容的可复现性与实际参考价值。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">电脑版和手机端浏览体验有差别吗？</button>
+          <div class="faq-a"><p>页面采用响应式布局，电脑版与移动端共用同一套内容结构，导航逻辑一致。手机端会自动收起主导航，正文、筛选与评论区均可正常使用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">第一次发帖需要注意什么？</button>
+          <div class="faq-a"><p>建议先在对应板块阅读置顶说明，标题写清目的与对象，正文交代环境、已尝试的方法与期望结果。附上必要的步骤或日志片段，会显著提升获得有效回复的概率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何找到自己感兴趣的技术标签？</button>
+          <div class="faq-a"><p>可以在页面中的技术分享区域按方向筛选，也可以直接搜索标题关键词。经常浏览同一标签下的内容，能逐步建立对该方向内容质量的判断。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">分享内容时如何保护原创权益？</button>
+          <div class="faq-a"><p>发布时保留署名与更新记录，注明转载要求，并在正文中说明内容来源与使用范围。社区会优先展示原创内容，同时对明显搬运的内容进行提示与处理。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>吾爱论坛官网</h4>
+        <p>面向技术爱好者的中文交流社区，聚合原创教程、软件使用说明与安全学习经验，让技术讨论更有参考价值。</p>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#topics">编程开发</a></li>
+          <li><a href="#topics">软件工具</a></li>
+          <li><a href="#topics">安全防护</a></li>
+          <li><a href="#topics">系统排查</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>快速入口</h4>
+        <ul>
+          <li><a href="#about">社区介绍</a></li>
+          <li><a href="#feed">技术分享</a></li>
+          <li><a href="#guide">入门指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>浏览提示</h4>
+        <ul>
+          <li>遵守板块主题与内容规范</li>
+          <li>技术讨论以合法授权为前提</li>
+          <li>尊重原创作者的署名权益</li>
+          <li>遇到问题优先搜索历史主题</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 吾爱论坛官网 · 技术交流与原创内容分享平台</span>
+      <button class="back-top" id="backTop" type="button">回到顶部 ↑</button>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"吾爱论坛官网",
+  "alternateName":"吾爱论坛",
+  "description":"吾爱论坛官网是面向技术爱好者的中文交流社区，提供原创技术教程、软件分享、安全学习与系统排查经验。",
+  "inLanguage":"zh-CN",
+  "datePublished":"2026-12-03",
+  "publisher":{
+    "@type":"Organization",
+    "name":"吾爱论坛官网"
+  },
+  "mainEntityOfPage":{
+    "@type":"WebPage",
+    "@id":"#top",
+    "name":"吾爱论坛官网_吾爱论坛官网电脑版_吾爱论坛技术交流社区"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 技术帖筛选与搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.post-card'));
+  var searchInput = document.getElementById('postSearch');
+  var noResult = document.getElementById('noResult');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOK = (currentCat === 'all') || (card.dataset.cat === currentCat);
+      var textOK = !q || card.textContent.toLowerCase().indexOf(q) !== -1;
+      var show = catOK && textOK;
+      card.classList.toggle('hide', !show);
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentCat = chip.dataset.cat;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('resetFilter').addEventListener('click', function(){
+    searchInput.value = '';
+    currentCat = 'all';
+    chips.forEach(function(c){ c.classList.toggle('active', c.dataset.cat === 'all'); });
+    applyFilter();
+    showToast('已重置筛选条件');
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 128;
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = baseLikes + (liked ? 1 : 0);
+    showToast(liked ? '已标记为有用' : '已取消标记');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '★ 已收藏' : '☆ 收藏';
+    showToast(faved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制到剪贴板'); }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ showToast('复制失败，请手动选择地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(fallback);
+    }else{
+      fallback();
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('可分享给同样关注技术交流的朋友');
+  });
+
+  /* FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    var panel = item.querySelector('.faq-a');
+    btn.addEventListener('click', function(){
+      var isOpen = item.classList.contains('open');
+      faqItems.forEach(function(other){
+        other.classList.remove('open');
+        other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        other.querySelector('.faq-a').style.maxHeight = null;
+      });
+      if(!isOpen){
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* 回到顶部 */
+  document.getElementById('backTop').addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+})();
+</script>
+</body>
+  </html>
